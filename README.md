@@ -5,8 +5,6 @@ This is a sample project to demonstrate the use of HTML, CSS and JavaScript. Sta
 ## How to run
 
 1. Run the follwing command in your terminal:
-```bash
-live-server --no-browser
-```
+https://srishti-js2.bytexl.live/
 
 2. Refresh the URL in simple browser to see the output
